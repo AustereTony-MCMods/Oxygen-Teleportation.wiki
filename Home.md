@@ -13,7 +13,7 @@ Mod will provide to you:
 
 * ability to teleport to any player on the server. Players will have special privacy profiles: _free_ (any player can teleport to you at any moment), _request_ (players will need to send special request to you and you will need to accept it to allow teleportation) and _disabled_ (no one will be able to teleport to you or send request) which will define teleportation behavior.
 
-* ability to set _favorite camp_ and teleport to it with key press ("H" by default).
+* ability to set **favorite camp** and teleport to it with key press ("H" by default).
 
 Also camps and locations can have special names, descriptions and preview images. 
 
@@ -21,3 +21,4 @@ Mod features can be configured with "config.json" file located in ".../config/ox
 
 Navigation
 -----
+[Mod Configuration](https://github.com/AustereTony-MCMods/Oxygen-Teleportation/wiki/Mod-Configuration)
