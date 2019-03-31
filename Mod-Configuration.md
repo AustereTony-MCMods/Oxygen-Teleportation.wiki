@@ -6,7 +6,7 @@ The structure:
 
 ### Settings
 
-** Main **
+**Main**
 
 Main setting section.
 
@@ -38,7 +38,7 @@ Defines default privacy profile for players to teleport via "Players" section. A
 
 Teleportation request expire time in seconds. Requests can be send to players with "request" privacy profiles.
 
-** Camps **
+**Camps**
 
 1. "enable_camps"
 
@@ -56,7 +56,7 @@ Delay (in seconds) before teleportation after "move" button press or favorite ca
 
 Teleportation cooldown (in seconds) for camps. Untill cooldown expires teleportation to another camp will be impossible.
 
-** Locations **
+**Locations**
 
 1. "enable_locations"
 
@@ -74,7 +74,7 @@ Delay (in seconds) before teleportation after "move" button press.
 
 Teleportation cooldown (in seconds) for locations. Untill cooldown expires teleportation to another location will be impossible.
 
-** Players **
+**Players**
 
 1. "enable_players"
 
