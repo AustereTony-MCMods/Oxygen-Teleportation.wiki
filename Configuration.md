@@ -26,18 +26,6 @@ If set to "false" player must not move to teleport. After using "move" button in
 
 If set to "false" teleportation to points or players in different dimension is unavailable.
 
-5. "enable_favorite_camp"
-
-If set to "true" favorite camps and "Move to favorite Camp" keybinding usage will be available.
-
-6. "default_jump_profile"
-
-Defines default privacy profile for players to teleport via "Players" section. All players will have this profile on world join by default: 0 - "free" - any player can teleport to you at any moment; 1 - "request" - player will need to send request to you, 2 - "disabled" - no one can teleport or send request to you (players with such profile will be displayed in player list only for _operators_). 
-
-7. "jump_request_expire_seconds"
-
-Teleportation request expire time in seconds. Requests can be send to players with "request" privacy profiles.
-
 **Camps**
 
 1. "enable_camps"
@@ -55,6 +43,22 @@ Delay (in seconds) before teleportation after "move" button press or favorite ca
 4. "cooldown_seconds"
 
 Teleportation cooldown (in seconds) for camps. Untill cooldown expires teleportation to another camp will be impossible.
+
+5. "enable_favorite_camp"
+
+If set to "true" favorite camps and "Move to favorite Camp" keybinding usage will be available.
+
+6. "enable_camp_invitations"
+
+If set to "true" players can invite others to their camps.
+
+7. "invitation_request_expire_time_seconds"
+
+Camp invitation request expire time in seconds.
+
+8. "max_invited_players_per_camp"
+
+Maximum invitations per camp.
 
 **Locations**
 
@@ -74,6 +78,10 @@ Delay (in seconds) before teleportation after "move" button press.
 
 Teleportation cooldown (in seconds) for locations. Untill cooldown expires teleportation to another location will be impossible.
 
+5. "allow_locations_creation_for_all"
+
+If "true" locations creation will be available for all players. Only owner able to edit location.
+
 **Players**
 
 1. "enable_players"
@@ -87,3 +95,29 @@ Delay (in seconds) before teleportation after "move" button press or teleportati
 3. "cooldown_seconds"
 
 Teleportation cooldown (in seconds) for players. Untill cooldown expires teleportation to another player will be impossible.
+
+4. "default_jump_profile"
+
+Defines default privacy profile for players to teleport via "Players" section. All players will have this profile on world join by default: 0 - "free" - any player can teleport to you at any moment; 1 - "request" - player will need to send request to you, 2 - "disabled" - no one can teleport or send request to you (players with such profile will be displayed in player list only for _operators_). 
+
+5. "jump_request_expire_seconds"
+
+Teleportation request expire time in seconds. Requests can be send to players with "request" privacy profiles.
+
+**Fees**
+
+1. "fee_mode"
+
+If "0" (zero) currency will be used as a fee, if "1" item will be used as a fee (emerald by default).
+
+2. "camp_teleportation_fee"
+
+Camp teleportation fee.
+
+3. "location_teleportation_fee"
+
+Location teleportation fee.
+
+4. "jump_to_player_fee"
+
+Teleportation to player fee.
