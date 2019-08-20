@@ -21,9 +21,6 @@ Mod features can be configured with "config.json" file located in ".../config/ox
 
 Navigation
 -----
-[Mod Configuration](https://github.com/AustereTony-MCMods/Oxygen-Teleportation/wiki/Mod-Configuration)
+[Configuration](https://github.com/AustereTony-MCMods/Oxygen-Teleportation/wiki/Configuration)
 
-Technical Information
------
-
-All mod data saved in "<game folder>/oxygen/" folder, data unique for every world and player. For each created world in its folder will be created "worldid.txt" file with world identifier, used by Oxygen to link world data and world itself.
+[Fees](https://github.com/AustereTony-MCMods/Oxygen-Teleportation/wiki/Fees)
